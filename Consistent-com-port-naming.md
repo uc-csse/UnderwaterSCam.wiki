@@ -1,3 +1,5 @@
+**UPDATE:** [This was more useful](https://indilib.org/support/tutorials/157-persistent-serial-port-mapping.html)
+
 Stolen from [StackOverflow](https://stackoverflow.com/questions/4800099/how-to-identify-multiple-usb-serial-adapters-under-ubuntu-10-1)
 
 Use the following `udev` rule to map `/dev/ttyUSB{?}` devices into the `/dev/usb-ports/%bus_id-%port_id` link.
